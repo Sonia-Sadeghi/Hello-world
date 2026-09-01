@@ -1,8 +1,14 @@
-#hello-world
-Hello world repository for Git tutorial.
-This is an example repository for the Git tutorial.
-This tutorial focuses mainly on Git and using Github as its remote.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+</head>
+<body>
 
-This repo is built step by step in the tutorial.
+    <h1>Hello World!</h1>
+    <p>This is my first HTML file.</p>
 
-It now includes steps for Github
+</body>
+</html>
